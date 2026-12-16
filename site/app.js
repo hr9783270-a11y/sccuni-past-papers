@@ -1,0 +1,12 @@
+(()=>{'use strict';let $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+ const menu=$('.mobile-browse');menu?.addEventListener('click',()=>{let open=$('#sidebar').classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
+ $('.side-search')?.addEventListener('input',e=>{let q=e.target.value.trim().toLowerCase();$$('.board').forEach(b=>{b.hidden=!b.textContent.toLowerCase().includes(q);if(q&&!b.hidden)b.open=true})});
+ const filters=$$('[data-filter]'),rows=$$('.result'),search=$('#paper-search'),count=$('#result-count'),empty=$('#no-results');
+ const refresh=()=>{let n=0,q=(search?.value||'').trim().toLowerCase();for(let r of rows){let match=filters.every(f=>!f.value||r.dataset[f.dataset.filter]===f.value)&&(!q||r.textContent.toLowerCase().includes(q));r.hidden=!match;if(match)n++}if(count)count.textContent=n+' '+(n===1?'year paper':'year papers');if(empty){empty.hidden=n>0;if(rows.length)empty.textContent='No papers match these filters.'}};
+ filters.forEach(f=>f.addEventListener('change',refresh));search?.addEventListener('input',refresh);$('#reset-filters')?.addEventListener('click',()=>{filters.forEach(f=>f.value='');if(search)search.value='';refresh()});
+ const workspace=$('#paper-workspace');if(!workspace)return;let factor=1,auto=true;
+ function fit(){for(let sheet of $$('.exam-paper-sheet')){let width=sheet.parentElement.clientWidth-16,fit=Math.min(1,width/1240),min=window.innerWidth<=720?.63:fit;sheet.style.setProperty('--paper-zoom',String(auto?Math.max(min,fit):Math.min(1.75,Math.max(.24,fit*factor))))}}
+ $$('[data-view]').forEach(b=>b.addEventListener('click',()=>{workspace.className='view-'+b.dataset.view;$$('[data-view]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}));
+ $$('[data-zoom]').forEach(b=>b.addEventListener('click',()=>{let z=b.dataset.zoom;if(z==='fit'){factor=1;auto=false}else{if(auto){auto=false;factor=window.innerWidth<=720?Math.max(1,.63/Math.min(1,($('.paper-viewport').clientWidth-16)/1240)):1}factor*=z==='in'?1.2:1/1.2}fit()}));
+ fit();window.addEventListener('resize',fit,{passive:true});$$('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));window.addEventListener('beforeprint',()=>{$$('.paper-page').forEach(page=>{page.style.minHeight='0';let h=page.scrollHeight;page.style.setProperty('--print-zoom',String(Math.min(.59,1050/h)));page.style.minHeight=''})});
+})();
