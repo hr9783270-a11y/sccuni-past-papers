@@ -29,6 +29,15 @@
           "value": "no-store"
         }
       ]
+    },
+    {
+      "source": "/assets/(.*)\\.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
     }
   ],
   "functions": {
