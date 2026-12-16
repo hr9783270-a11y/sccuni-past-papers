@@ -1,6 +1,6 @@
 'use strict';
 const http=require('http'),fs=require('fs'),path=require('path'),cp=require('child_process');
-if(!process.env.ADMIN_PASSWORD||process.env.ADMIN_PASSWORD.length<12){console.error('Set ADMIN_PASSWORD (at least 12 characters) before starting.');process.exit(1)}
+if(process.env.ADMIN_PASSWORD&&process.env.ADMIN_PASSWORD.length<12){console.error('Set ADMIN_PASSWORD (at least 12 characters) before starting.');process.exit(1)}
 process.env.LOCAL_STUDIO='1';const app=require('./site/publisher.cjs'),root=path.join(__dirname,'dist');cp.execFileSync(process.execPath,[path.join(__dirname,'build.cjs')],{stdio:'inherit'});cp.execFileSync(process.execPath,[path.join(__dirname,'site/pdf.cjs')],{stdio:'inherit'});
 http.createServer((req,res)=>{
  const pathname=new URL(req.url,'http://localhost').pathname;if(pathname.replace(/\/$/,'')==='/api/papers')return app(req,res);

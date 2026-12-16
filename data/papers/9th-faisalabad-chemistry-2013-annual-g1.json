@@ -1,0 +1,782 @@
+{
+  "id": "9th-faisalabad-chemistry-2013-annual-g1",
+  "classKey": "9th",
+  "classLabel": "9th Class (SSC-I)",
+  "classUr": "جماعت نہم",
+  "boardId": "bise-faisalabad",
+  "boardName": "BISE Faisalabad",
+  "subject": "Chemistry",
+  "subjectUr": "کیمسٹری",
+  "year": 2013,
+  "session": "annual",
+  "group": "Group I",
+  "objectiveGroupUr": "پہلا گروپ",
+  "subjectiveGroupUr": "پہلا گروپ",
+  "shortLabel": "Chemistry 2013 Group I",
+  "paperCode": "",
+  "serialCode": "",
+  "subjectiveSerialCode": "",
+  "stars": false,
+  "courseType": "Annual 2013",
+  "sourceNote": "Source: retyped guide copies of the board paper (ilmkidunya), English-medium and Urdu-medium combined; no board copy was found online. The English copy gives the subjective paper as 63 marks / 02:45; the Urdu copy prints 48 marks / 01:45 — the English header is used. The two copies also differ in Q.3 and Q.4: English “any Six parts (6×2=12)” for both, Urdu “چھ اجزا (5x2=10)” and “پانچ اجزا (5x2=10)”; and in the Part II note (English “any two … (7×3=21)”, Urdu “تین”). Q.3 parts are in the English order (the Urdu copy orders them differently). Kept as printed: MCQ 2 option D (English “Nothing”, Urdu “ڈالٹن”); Q.3(ix) “dissolvd”; Q.4(v) “oxiding”; Q.10(a)(i) English “solution of ammonium chloride”, Urdu “تصعید” (sublimation). Practical marks are not printed.",
+  "objective": {
+    "timeAllowed": "15 Minutes",
+    "timeAllowedUr": "15 منٹ",
+    "maxMarks": 12,
+    "mcqs": [
+      {
+        "no": 1,
+        "en": "The study of manufacturing of chemical compounds on commercial scales is called.",
+        "ur": "تجارتی پیمانے پر کمپاؤنڈ بنانے کے طریقوں کا مطالعہ کہلاتا ہے:",
+        "options": [
+          {
+            "key": "A",
+            "en": "Inorganic chemistry",
+            "ur": "ان آرگینک کیمسٹری"
+          },
+          {
+            "key": "B",
+            "en": "Industrial chemistry",
+            "ur": "انڈسٹریل کیمسٹری"
+          },
+          {
+            "key": "C",
+            "en": "Environmental chemistry",
+            "ur": "انوائرنمنٹل کیمسٹری"
+          },
+          {
+            "key": "D",
+            "en": "Nuclear chemistry",
+            "ur": "نیوکلیئر کیمسٹری"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 2,
+        "en": "When U-235 breaks up, it produces.",
+        "ur": "جب U-235 ٹوٹتا ہے تو اس سے پیدا ہوتے ہیں:",
+        "options": [
+          {
+            "key": "A",
+            "en": "Electrons",
+            "ur": "الیکٹرونز"
+          },
+          {
+            "key": "B",
+            "en": "Neutrons",
+            "ur": "نیوٹرونز"
+          },
+          {
+            "key": "C",
+            "en": "Protons",
+            "ur": "پروٹونز"
+          },
+          {
+            "key": "D",
+            "en": "Nothing",
+            "ur": "ڈالٹن"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 3,
+        "en": "The scientist who put forth the Plum Pudding Theory is.",
+        "ur": "پلم پڈنگ تھیوری کس سائنسدان نے پیش کی؟",
+        "options": [
+          {
+            "key": "A",
+            "en": "Bohr",
+            "ur": "بوہر"
+          },
+          {
+            "key": "B",
+            "en": "Thomson",
+            "ur": "تھامسن"
+          },
+          {
+            "key": "C",
+            "en": "Rutherford",
+            "ur": "ردرفورڈ"
+          },
+          {
+            "key": "D",
+            "en": "Dalton",
+            "ur": "ڈالٹن"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 4,
+        "en": "The elements of which block are transition metals.",
+        "ur": "دوری جدول کے کس بلاک کے ایلیمنٹس ٹرانزیشن میٹلز ہیں:",
+        "options": [
+          {
+            "key": "A",
+            "en": "s-block",
+            "ur": "S-block"
+          },
+          {
+            "key": "B",
+            "en": "p-block",
+            "ur": "P-block"
+          },
+          {
+            "key": "C",
+            "en": "d-block",
+            "ur": "D-block"
+          },
+          {
+            "key": "D",
+            "en": "f-block",
+            "ur": "F-block"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 5,
+        "en": "Which molecule has triple covalent bond?",
+        "ur": "کس مالیکیول میں ٹرپل کوویلنٹ بانڈ پایا جاتا ہے؟",
+        "options": [
+          {
+            "key": "A",
+            "en": "O2",
+            "ur": "O2"
+          },
+          {
+            "key": "B",
+            "en": "C2H4",
+            "ur": "C2H4"
+          },
+          {
+            "key": "C",
+            "en": "N2",
+            "ur": "N2"
+          },
+          {
+            "key": "D",
+            "en": "NH3",
+            "ur": "NH3"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 6,
+        "en": "One atmospheric pressure is equal to how many Pascals?",
+        "ur": "ایک ایٹموسفیرک پریشر کتنے پاسکلز کے برابر ہوتا ہے؟",
+        "options": [
+          {
+            "key": "A",
+            "en": "101325",
+            "ur": "101325"
+          },
+          {
+            "key": "B",
+            "en": "10325",
+            "ur": "10325"
+          },
+          {
+            "key": "C",
+            "en": "106075",
+            "ur": "106075"
+          },
+          {
+            "key": "D",
+            "en": "10523",
+            "ur": "10523"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 7,
+        "en": "The particles of solid substances are not mobile, this property is called.",
+        "ur": "ٹھوس شے کے پارٹیکلز موبائل نہیں ہوتے۔ اس خاصیت کو کہتے ہیں:",
+        "options": [
+          {
+            "key": "A",
+            "en": "Rigidity",
+            "ur": "رجیڈیٹی"
+          },
+          {
+            "key": "B",
+            "en": "Density",
+            "ur": "ڈینسٹی"
+          },
+          {
+            "key": "C",
+            "en": "Allotropy",
+            "ur": "ایلوٹروپی"
+          },
+          {
+            "key": "D",
+            "en": "Mobility",
+            "ur": "موبیلیٹی"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 8,
+        "en": "Which will show negligible effect of temperature on its solubility?",
+        "ur": "کس کی سولوبیلٹی پر ٹمپریچر کا معمولی اثر ہوگا؟",
+        "options": [
+          {
+            "key": "A",
+            "en": "NaCl",
+            "ur": "NaCl"
+          },
+          {
+            "key": "B",
+            "en": "NaNO3",
+            "ur": "NaNO3"
+          },
+          {
+            "key": "C",
+            "en": "KNO3",
+            "ur": "KNO3"
+          },
+          {
+            "key": "D",
+            "en": "KCl",
+            "ur": "KCl"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 9,
+        "en": "The solution which is formed by dissolving a substance in water is called.",
+        "ur": "ایسا سلوشن جو کسی شے کو پانی میں حل کرنے سے بنے کہلاتا ہے:",
+        "options": [
+          {
+            "key": "A",
+            "en": "Saturated solution",
+            "ur": "سیچوریٹڈ سلوشن"
+          },
+          {
+            "key": "B",
+            "en": "Unsaturated solution",
+            "ur": "ان سیچوریٹڈ سلوشن"
+          },
+          {
+            "key": "C",
+            "en": "Aqueous solution",
+            "ur": "ایکوئس سلوشن"
+          },
+          {
+            "key": "D",
+            "en": "Super saturated solution",
+            "ur": "سپر سیچوریٹڈ سلوشن"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 10,
+        "en": "The oxidation number of sulphur in H2SO4 is.",
+        "ur": "H2SO4 میں سلفر کا آکسیڈیشن نمبر ہے:",
+        "options": [
+          {
+            "key": "A",
+            "en": "+2",
+            "ur": "+2"
+          },
+          {
+            "key": "B",
+            "en": "+4",
+            "ur": "+4"
+          },
+          {
+            "key": "C",
+            "en": "+6",
+            "ur": "+6"
+          },
+          {
+            "key": "D",
+            "en": "+8",
+            "ur": "+8"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 11,
+        "en": "Which is not a strong electrolyte?",
+        "ur": "کونسا ایک طاقتور الیکٹرولائٹ نہ ہے؟",
+        "options": [
+          {
+            "key": "A",
+            "en": "HCl",
+            "ur": "HCl"
+          },
+          {
+            "key": "B",
+            "en": "CH3COOH",
+            "ur": "CH3COOH"
+          },
+          {
+            "key": "C",
+            "en": "NaOH",
+            "ur": "NaOH"
+          },
+          {
+            "key": "D",
+            "en": "H2SO4",
+            "ur": "H2SO4"
+          }
+        ],
+        "translated": []
+      },
+      {
+        "no": 12,
+        "en": "Which element has highest electronegativity?",
+        "ur": "کس ایلیمنٹ کی الیکٹرونیگیٹیویٹی سب سے زیادہ ہے؟",
+        "options": [
+          {
+            "key": "A",
+            "en": "F",
+            "ur": "F"
+          },
+          {
+            "key": "B",
+            "en": "O",
+            "ur": "O"
+          },
+          {
+            "key": "C",
+            "en": "Cl",
+            "ur": "Cl"
+          },
+          {
+            "key": "D",
+            "en": "N",
+            "ur": "N"
+          }
+        ],
+        "translated": []
+      }
+    ]
+  },
+  "subjective": {
+    "timeAllowed": "2.45 hours",
+    "timeAllowedUr": "2.45 گھنٹے",
+    "maxMarks": 63,
+    "part1HeadingEn": "Part - I",
+    "part1HeadingUr": "حصہ اوّل",
+    "shortQuestions": [
+      {
+        "qNo": "2",
+        "marks": "10",
+        "headingEn": "Write short answers of any Five parts. (5 × 2 = 10)",
+        "headingUr": "درج ذیل میں سے کوئی پانچ اجزا کے جوابات تحریر کریں۔ (سوال کا نمبر اور جزو نمبر ضرور تحریر کریں)",
+        "parts": [
+          {
+            "label": "i",
+            "en": "What is empirical formula of acetic acid (CH3COOH)? Find out its molecular mass.",
+            "ur": "ایسٹک ایسڈ CH3COOH کا امپیریکل فارمولا کیا ہے؟ اس کا مالیکیولر ماس معلوم کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "ii",
+            "en": "Differentiate between molecular mass and formula mass.",
+            "ur": "مالیکیولر ماس اور فارمولا ماس میں فرق واضح کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "iii",
+            "en": "Calculate the formula mass of potassium sulphate (K2SO4).",
+            "ur": "پوٹاشیم سلفیٹ (K2SO4) کا فارمولا ماس معلوم کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "iv",
+            "en": "Write down the electronic configuration of chloride ion Cl^-.",
+            "ur": "کلورائیڈ آئن (Cl^-) کی الیکٹرانک کنفگریشن لکھیے۔",
+            "translated": []
+          },
+          {
+            "label": "v",
+            "en": "Give four characteristics of cathode rays.",
+            "ur": "کیتھوڈ ریز کی چار خصوصیات لکھیے۔",
+            "translated": []
+          },
+          {
+            "label": "vi",
+            "en": "For what purpose is U-235 used?",
+            "ur": "U-235 کس مقصد کیلئے استعمال کیا جاتا ہے؟",
+            "translated": []
+          },
+          {
+            "label": "vii",
+            "en": "What is the trend of ionization energy in a group and period?",
+            "ur": "پیریڈ اور گروپ میں آئیونائزیشن انرجی کا رجحان کیا ہے؟",
+            "translated": []
+          },
+          {
+            "label": "viii",
+            "en": "Define mendeleev’s periodic law.",
+            "ur": "مینڈلیف پیریاڈک لاء کی تعریف بیان کیجیے۔",
+            "translated": []
+          }
+        ]
+      },
+      {
+        "qNo": "3",
+        "marks": "12",
+        "headingEn": "Write short answers of any Six parts. (6 × 2 = 12)",
+        "headingUr": "درج ذیل میں سے کوئی چھ اجزا کے جوابات تحریر کریں۔ (سوال کا نمبر اور جزو نمبر ضرور تحریر کریں)",
+        "parts": [
+          {
+            "label": "i",
+            "en": "Define ionization energy.",
+            "ur": "آئیونائزیشن انرجی کی تعریف کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "ii",
+            "en": "How do atoms follow octet rule?",
+            "ur": "ایٹم کس طرح اوکٹیٹ رول پر عمل کرتے ہیں؟",
+            "translated": []
+          },
+          {
+            "label": "iii",
+            "en": "Why does ice float on water?",
+            "ur": "برف پانی پر کیوں تیرتی ہے؟",
+            "translated": []
+          },
+          {
+            "label": "iv",
+            "en": "Why the gases are compressible?",
+            "ur": "گیسوں کو کیوں دبایا جا سکتا ہے؟",
+            "translated": []
+          },
+          {
+            "label": "v",
+            "en": "Define standard atmospheric pressure. What are its units?",
+            "ur": "سٹینڈرڈ ایٹموسفیرک پریشر کی تعریف کیجیے۔ اس کے یونٹ کیا ہیں؟",
+            "translated": []
+          },
+          {
+            "label": "vi",
+            "en": "Define freezing point.",
+            "ur": "فریزنگ پوائنٹ کی تعریف کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "vii",
+            "en": "What do you mean by percentage (Mass/Mass)(%m/m)?",
+            "ur": "پرسنٹیج (ماس/ماس) (%m/m) سے کیا مراد ہے؟",
+            "translated": []
+          },
+          {
+            "label": "viii",
+            "en": "Define unsaturated solution.",
+            "ur": "ان سیچوریٹڈ سلوشن کی تعریف کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "ix",
+            "en": "Why test-tube becomes cold when KNO3 is dissolvd in water?",
+            "ur": "جب KNO3 کو پانی میں حل کیا جاتا ہے تو ٹیسٹ ٹیوب ٹھنڈی کیوں ہو جاتی ہے؟",
+            "translated": []
+          }
+        ]
+      },
+      {
+        "qNo": "4",
+        "marks": "12",
+        "headingEn": "Write short answers of any Six parts. (6 × 2 = 12)",
+        "headingUr": "درج ذیل میں سے کوئی پانچ اجزا کے جوابات تحریر کریں۔ (سوال کا نمبر اور جزو نمبر ضرور تحریر کریں)",
+        "parts": [
+          {
+            "label": "i",
+            "en": "Identify as colloids and suspensions. Paints, Soap solution, Milk, Milk of magnesia.",
+            "ur": "دیے گئے کولائیڈز اور سسپنشن کی شناخت کیجیے: پینٹس، صابن کا محلول، دودھ، ملک آف میگنیشیا۔",
+            "translated": []
+          },
+          {
+            "label": "ii",
+            "en": "Define electrolysis.",
+            "ur": "الیکٹرولیسز کی تعریف کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "iii",
+            "en": "Write equations for reactions of electrolysis of the molten sodium chloride at anode and cathode.",
+            "ur": "پگھلے ہوئے سوڈیم کلورائیڈ کی الیکٹرولیسز کے دوران کیتھوڈ اور اینوڈ پر ہونے والے ری ایکشنز تحریر کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "iv",
+            "en": "Differentiate between strong and weak electrolytes.",
+            "ur": "طاقتور اور کمزور الیکٹرولائٹس میں فرق واضح کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "v",
+            "en": "Define oxiding and reducing agents.",
+            "ur": "آکسیڈائزنگ اور ریڈیوسنگ ایجنٹس کی تعریف کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "vi",
+            "en": "What is galvanizing? Explain.",
+            "ur": "گیلوانائزنگ کیا ہوتی ہے؟ وضاحت کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "vii",
+            "en": "Compare the alkali metals and alkaline earth metals.",
+            "ur": "الکلی میٹلز اور الکلائن ارتھ میٹلز کا موازنہ کیجیے۔",
+            "translated": []
+          },
+          {
+            "label": "viii",
+            "en": "Write down the uses of magnesium.",
+            "ur": "میگنیشیم کے استعمالات تحریر کیجیے۔",
+            "translated": []
+          }
+        ]
+      }
+    ],
+    "part2BannerEn": "Attempt any two Questions. Each question has (7 × 3 = 21) marks.",
+    "part2BannerUr": "نوٹ: کوئی سے تین سوالات کے جوابات تحریر کیجیے۔ (3x7 = 21)",
+    "longQuestions": [
+      {
+        "qNo": "5",
+        "parts": [
+          {
+            "label": "a",
+            "sub": "",
+            "urPrefix": "(الف)",
+            "marks": "4",
+            "en": "What is electronic configuration? Write the electronic configuration of Al^3+ ion.",
+            "ur": "الیکٹرانک کنفگریشن سے کیا مراد ہے؟ Al^3+ آئن کی الیکٹرانک کنفگریشن لکھیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          },
+          {
+            "label": "b",
+            "sub": "",
+            "urPrefix": "(ب)",
+            "marks": "3",
+            "en": "Differentiate between these with examples. (i) Molecule & gram molecule (ii) Atom & gram atom.",
+            "ur": "درج ذیل کے درمیان مثالوں سے فرق واضح کیجیے۔ (i) مالیکیول اور گرام مالیکیول (ii) ایٹم اور گرام ایٹم",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          }
+        ]
+      },
+      {
+        "qNo": "6",
+        "parts": [
+          {
+            "label": "a",
+            "sub": "",
+            "urPrefix": "(الف)",
+            "marks": "4",
+            "en": "What do you mean by shielding effect? Explain its trends in periodic table.",
+            "ur": "شیلڈنگ ایفیکٹ سے کیا مراد ہے؟ پیریاڈک ٹیبل میں اس کے رجحانات کی وضاحت کیجیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          },
+          {
+            "label": "b",
+            "sub": "",
+            "urPrefix": "(ب)",
+            "marks": "3",
+            "en": "Describe the properties of covalent compounds.",
+            "ur": "کوویلنٹ کمپاؤنڈز کی خصوصیات بیان کیجیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          }
+        ]
+      },
+      {
+        "qNo": "7",
+        "parts": [
+          {
+            "label": "a",
+            "sub": "",
+            "urPrefix": "(الف)",
+            "marks": "4",
+            "en": "Define and explain Boyle’s law of gases.",
+            "ur": "بوائل کے گیسز کے قانون کی تعریف اور وضاحت کیجیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          },
+          {
+            "label": "b",
+            "sub": "",
+            "urPrefix": "(ب)",
+            "marks": "3",
+            "en": "Explain the solute - solvent interaction for the preparation of solution.",
+            "ur": "سلوشن کی تیاری کے لئے سولیوٹ۔سولوینٹ انٹرایکشن کی وضاحت کیجیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          }
+        ]
+      },
+      {
+        "qNo": "8",
+        "parts": [
+          {
+            "label": "a",
+            "sub": "",
+            "urPrefix": "(الف)",
+            "marks": "4",
+            "en": "What is the comparison of electrolytic and galvanic cells?",
+            "ur": "الیکٹرولیٹک اور گیلوانک سیلز کا موازنہ کیجیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          },
+          {
+            "label": "b",
+            "sub": "",
+            "urPrefix": "(ب)",
+            "marks": "3",
+            "en": "What are important physical characteristics of metals?",
+            "ur": "میٹلز کی اہم طبعی خصوصیات تحریر کیجیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          }
+        ]
+      },
+      {
+        "qNo": "9",
+        "parts": [
+          {
+            "label": "a",
+            "sub": "",
+            "urPrefix": "(الف)",
+            "marks": "4",
+            "en": "Define solution. Why platinum is used for making jewellery?",
+            "ur": "سلوشن کی تعریف کیجیے۔ جیولری بنانے کیلئے پلاٹینم کیوں استعمال کیا جاتا ہے؟",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          },
+          {
+            "label": "b",
+            "sub": "",
+            "urPrefix": "(ب)",
+            "marks": "3",
+            "en": "Discuss the electrolysis of water.",
+            "ur": "پانی کی الیکٹرولیسز کو تفصیل سے بیان کیجیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          }
+        ]
+      }
+    ]
+  },
+  "practical": {
+    "bannerEn": "PART - III (Practical Part) — Attempt any two Questions. Each question has (5 × 2 = 10) marks.",
+    "bannerUr": "حصہ سوم عملی — نوٹ: کوئی سے دو سوالات کے جوابات تحریر کیجیے۔ (5 x 2 = 10)",
+    "questions": [
+      {
+        "qNo": "10",
+        "parts": [
+          {
+            "label": "a",
+            "sub": "i",
+            "urPrefix": "(الف)",
+            "marks": "",
+            "en": "(a) (i) Which material is required for the solution of ammonium chloride.",
+            "ur": "(i) امونیم کلورائیڈ کی تصعید کیلئے کونسا سامان درکار ہوگا؟",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          },
+          {
+            "label": "a",
+            "sub": "ii",
+            "urPrefix": "(ii)",
+            "marks": "",
+            "en": "(ii) Write the procedure for the preparation of 100cm^3 of 0.1M solution from the given 1M NaOH solution.",
+            "ur": "دیے گئے 1M سوڈیم ہائیڈروآکسائیڈ (NaOH) سلوشن سے 0.1M 100cm^3 سلوشن تیار کرنے کا طریقہ بیان کیجیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          },
+          {
+            "label": "b",
+            "sub": "i",
+            "urPrefix": "(ب)",
+            "marks": "",
+            "en": "(b) (i) What is the function of funnel?",
+            "ur": "(i) فنل کس کام آتا ہے؟",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          },
+          {
+            "label": "b",
+            "sub": "ii",
+            "urPrefix": "(ii)",
+            "marks": "",
+            "en": "(ii) Write the procedure for the determination of boiling point of ethyl alcohol.",
+            "ur": "ایتھائل الکوحل کا بوائلنگ پوائنٹ معلوم کرنے کا طریقہ بیان کیجیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          },
+          {
+            "label": "c",
+            "sub": "i",
+            "urPrefix": "(ج)",
+            "marks": "",
+            "en": "(c) (i) What is the function of burette?",
+            "ur": "(i) بیورٹ کس طرح کام کرتا ہے؟",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          },
+          {
+            "label": "c",
+            "sub": "ii",
+            "urPrefix": "(ii)",
+            "marks": "",
+            "en": "(ii) Write the procedure for separation of the given mixture of iron fillings and sand by physical method.",
+            "ur": "لوہ چون اور ریت کے دیے گئے آمیزہ کو طبعی طریقہ سے علیحدہ کرنے کا طریقہ بیان کیجیے۔",
+            "orEn": "",
+            "orUr": "",
+            "arabicText": "",
+            "translated": []
+          }
+        ]
+      }
+    ]
+  },
+  "flags": [],
+  "editorNotes": ""
+}

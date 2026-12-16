@@ -7,7 +7,7 @@ CMS is required. Every published year receives a downloadable PDF generated from
 The supplied eight incomplete year bundles stay in `data/in-review.json`.
 
 ## Run and test locally
-Node.js 20+; install dependencies before building.
+Use Node.js 24 LTS (22.17+ also supported); install dependencies before building. On Windows/macOS, Chrome or Edge is needed for PDF generation.
 ```sh
 npm ci
 npm run build
@@ -69,3 +69,6 @@ All PDFs regenerate at build time from the exam HTML. Jameel Noori Nastaleeq is 
 Submit sitemap in Google Search Console after connecting the final domain.
 No tool can guarantee 10/10 SEO or search ranking; run Lighthouse and Search
 Console after deployment and monitor real-world speed/indexing.
+
+## Folder-based publishing (no dashboard token)
+See WINDOWS-START-HERE.md. Import JSON files or ZIP archives from incoming-papers/ with npm run import, then commit and push approved data/papers/ files using GitHub Desktop. The raw inbox is ignored by Git. See IMPORT-PAPERS.cmd and PREVIEW-WEBSITE.cmd for Windows shortcuts.

@@ -4,3 +4,6 @@ node_modules/
 .env.*
 !.env.example
 __pycache__/
+
+# Raw, not-yet-approved import files stay on your computer.
+incoming-papers/
