@@ -1,1 +1,40 @@
-{"framework":null,"buildCommand":"","installCommand":"","outputDirectory":"public"}
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "installCommand": "npm install --ignore-scripts --no-audit --no-fund",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/studio/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ],
+  "functions": {
+    "api/papers.mjs": {
+      "includeFiles": "{papers.json,data/**}",
+      "maxDuration": 30
+    }
+  }
+}

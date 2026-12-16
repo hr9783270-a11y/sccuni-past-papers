@@ -1,0 +1,148 @@
+
+    /* =========================================================================
+       7. BISE PRINTED PAPER (matched to scanned originals)
+       The sheet is drawn at a fixed 1240px width and scaled with --paper-zoom,
+       so line breaks and proportions stay the same on every screen.
+       ========================================================================= */
+    @font-face {
+      font-family: 'Jameel Noori Nastaleeq Regular';
+      src: local('Jameel Noori Nastaleeq Regular'), local('Jameel Noori Nastaleeq'),
+           local('Noto Naskh Arabic');
+      font-weight: 400;
+      font-display: swap;
+    }
+
+    .paper-viewport { overflow-x: auto; padding-bottom: 6px; }
+    .exam-paper-sheet { --paper-zoom: 1; color: #000; }
+    .paper-page {
+      position: relative;
+      isolation: isolate;
+      zoom: var(--paper-zoom);
+      width: 1240px;
+      min-height: 1754px; /* A4 ratio */
+      margin: 0 auto 24px;
+      background: #fff;
+      box-shadow: 0 4px 22px rgba(15, 23, 42, .18);
+      display: flex;
+      flex-direction: column;
+      font-family: 'Times New Roman', Tinos, 'Liberation Serif', Times, serif;
+      line-height: 1.2;
+      -webkit-text-size-adjust: none;
+      text-size-adjust: none;
+    }
+    .view-objective .subj-page { display: none; }
+    .view-subjective .obj-page { display: none; }
+
+    .exam-paper-sheet .u {
+      font-family: 'Jameel Noori Nastaleeq Regular', 'Noto Nastaliq Urdu', serif;
+      font-weight: 400;
+      direction: rtl;
+      text-align: right;
+      font-size: 24px;
+      line-height: 1.6;
+      padding: 0;
+      word-spacing: .16em;
+    }
+    .exam-paper-sheet .e { direction: ltr; text-align: left; font-size: 23px; line-height: 1.22; }
+    .exam-paper-sheet sup, .exam-paper-sheet sub { font-size: .68em; line-height: 0; }
+    .exam-paper-sheet .lat { word-spacing: 0; font-family: 'Times New Roman', Tinos, 'Liberation Serif', serif; font-size: .9em; }
+    .exam-paper-sheet .heavy { -webkit-text-stroke: .45px #000; }
+    .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1; font-size: .8em; }
+    .frac i { font-style: normal; padding: 0 4px; }
+    .frac i + i { border-top: 1.5px solid #000; }
+
+
+    /* ---------- Objective page ---------- */
+    /* Sccuni watermark + header strip (drawn in empty margin space; paper layout is untouched) */
+    .paper-page::before {
+      content: ""; position: absolute; z-index: -1; pointer-events: none;
+      left: 50%; top: 50%; width: 1120px; height: 350px;
+      transform: translate(-50%, -50%) rotate(-32deg);
+      background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 200'><g opacity='.085'><g transform='translate(10 18) scale(2.7)'><path d='M32 6L9 17.5L32 29L55 17.5L32 6Z' fill='%23F8B125'/><circle cx='32' cy='31' r='8' fill='%235BA49A'/><path d='M10 36C18 36 25.5 39.5 32 46C38.5 39.5 46 36 54 36V51C46 51 38.5 53.5 32 58C25.5 53.5 18 51 10 51V36Z' fill='%232C2D4A'/></g><text x='196' y='128' font-family='Arial,Helvetica,sans-serif' font-weight='800' font-size='96' fill='%232C2D4A'>Sccuni</text></g></svg>") center / contain no-repeat;
+    }
+    .paper-tag {
+      position: absolute; top: 16px; left: 40px; right: 40px; height: 46px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      font-family: 'Times New Roman', Tinos, 'Liberation Serif', Times, serif; color: #000;
+    }
+    .obj-page .paper-tag { left: 60px; right: 60px; }
+    .paper-tag .pt-brand { display: flex; align-items: center; gap: 8px; font-family: Arial, Helvetica, sans-serif; font-weight: 800; font-size: 22px; color: #2C2D4A; letter-spacing: -.2px; }
+    .paper-tag .pt-brand svg { width: 36px; height: 36px; }
+    .paper-tag .pt-meta { text-align: right; line-height: 1.25; }
+    .paper-tag .pt-meta b { display: block; font-size: 21px; }
+    .paper-tag .pt-meta span { font-size: 17px; color: #333; }
+    .obj-page { padding: 84px 60px 24px; }
+    .obj-head { position: relative; height: 188px; }
+    .obj-head > div { position: absolute; }
+    .obj-roll { left: 18px; top: -8px; display: flex; align-items: flex-end; direction: rtl; gap: 8px; }
+    .obj-roll::after, .subj-roll::after { content: ""; width: 210px; border-bottom: 1.5px solid #000; margin-bottom: 9px; }
+    .obj-stars { left: 28px; top: 50px; display: grid; grid-template-columns: 58px 58px; gap: 20px 60px; }
+    .obj-stars svg { width: 58px; height: 56px; fill: none; stroke: #000; stroke-width: 2.6; }
+    .obj-title { left: 0; right: 0; top: 24px; text-align: center; }
+    .exam-paper-sheet .obj-title .u { text-align: center; }
+    .exam-paper-sheet .obj-title .cls { font-size: 29px; line-height: 1.4; }
+    .exam-paper-sheet .obj-title .sub { font-size: 33px; line-height: 1.55; }
+    .obj-title .meta { display: flex; direction: rtl; justify-content: center; gap: 80px; }
+    .exam-paper-sheet .obj-title .meta .u { font-size: 28px; line-height: 1.5; }
+    .obj-code { right: 0; top: 48px; width: 220px; text-align: center; font-size: 39px; line-height: 1.22; }
+    .obj-code .num { letter-spacing: 8px; padding-left: 8px; }
+
+    .obj-instr { display: flex; direction: rtl; border: 2.5px solid #000; margin: 0 22px 12px 24px; }
+    .obj-instr .tag { width: 95px; flex-shrink: 0; border-left: 2px solid #000; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .obj-instr .tag b { font-size: 24px; line-height: 1; }
+    .exam-paper-sheet .obj-instr .tag .u { text-align: center; }
+    .exam-paper-sheet .obj-instr .txt { flex: 1; padding: 2px 14px 6px; font-size: 23px; line-height: 1.7; }
+
+    .mcq { width: 100%; direction: rtl; border-collapse: collapse; table-layout: fixed; border: 1.5px solid #000; }
+    .mcq th, .mcq td { border: 1.5px solid #000; padding: 3px 5px; vertical-align: middle; }
+    .mcq th { height: 40px; font-size: 25px; }
+    .mcq td { height: 66px; }
+    .mcq .sr { text-align: center; font-size: 23px; }
+    .mcq .opt { text-align: center; font-size: 23px; }
+    .exam-paper-sheet .mcq .opt .u { display: block; text-align: center; }
+    .exam-paper-sheet .mcq .opt .e { display: block; text-align: center; line-height: 1.1; }
+    .exam-paper-sheet .mcq .qh .u { display: inline; font-size: 26px; }
+    .mcq .qh .slash { margin: 0 24px; font-weight: 400; }
+    .exam-paper-sheet .mcq th .u { line-height: 1.3; text-align: center; }
+
+    .paper-serial { text-align: center; font-size: 36px; margin-top: 12px; letter-spacing: 1px; }
+    .paper-credit { margin-top: auto; padding-top: 16px; text-align: right; font-size: 17px; color: #555; }
+
+    /* ---------- Subjective page ---------- */
+    .subj-page { padding: 70px 40px 20px; }
+    .subj-head { position: relative; text-align: center; }
+    .subj-roll { position: absolute; left: 20px; top: 0; display: flex; align-items: flex-end; direction: rtl; gap: 8px; }
+    .exam-paper-sheet .subj-head .u { text-align: center; }
+    .exam-paper-sheet .subj-head .cls { font-size: 27px; line-height: 1.45; }
+    .exam-paper-sheet .subj-head .sub { font-size: 33px; line-height: 1.6; }
+    .subj-head .meta { display: flex; direction: rtl; justify-content: center; gap: 36px; }
+    .exam-paper-sheet .subj-head .meta .u { font-size: 27px; line-height: 1.5; }
+    .part1 { display: flex; justify-content: center; align-items: center; gap: 22px; font-size: 27px; font-weight: 700; }
+    .exam-paper-sheet .part1 .u { font-size: 27px; line-height: 1.4; }
+
+    /* marks | text | question number */
+    .q-row { display: grid; grid-template-columns: 88px minmax(0, 1fr) 42px; align-items: start; }
+    .q-marks { font-size: 23px; padding-top: 9px; padding-left: 4px; }
+    .q-head .q-marks { font-weight: 700; }
+    .exam-paper-sheet .q-num { font-size: 23px; line-height: 1.6; text-align: right; direction: rtl; }
+    /* Short pair: English left + Urdu right on one line.
+       Long pair: wraps to Urdu on top, English underneath (as printed). */
+    .pair { display: flex; flex-direction: row-reverse; flex-wrap: wrap; align-items: center; column-gap: 16px; }
+    .pair > .q-en { margin-right: auto; }
+    .pair > div { max-width: 100%; }
+    .q-head .e { font-weight: 700; font-size: 23.5px; }
+    .exam-paper-sheet .q-head .u { font-size: 25px; }
+    .sp { display: flex; direction: rtl; align-items: baseline; gap: 12px; }
+    .sp .roman { width: 50px; flex-shrink: 0; text-align: right; direction: ltr; font-size: 22px; font-family: 'Times New Roman', Tinos, 'Liberation Serif', serif; }
+    .q-sub .q-en { padding-bottom: 1px; }
+
+    .part2 { margin: 4px 84px 6px 108px; border: 4px double #000; text-align: center; padding: 0 8px 5px; }
+    .exam-paper-sheet .part2 .u { text-align: center; font-size: 25px; line-height: 1.65; }
+    .part2 .e { font-weight: 700; }
+    .exam-paper-sheet .part2 .e { text-align: center; }
+    .or-line { text-align: center; font-weight: 700; font-size: 20px; }
+    .exam-paper-sheet .hadees { font-family: Amiri, serif; text-align: center; direction: rtl; font-size: 32px; line-height: 1.8; }
+    .source-note { border-top: 1.5px solid #000; margin-top: 12px; padding-top: 6px; font-size: 18px; }
+
+    .zoom-ctl button { min-width: 38px; }
+
