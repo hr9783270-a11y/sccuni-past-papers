@@ -1,0 +1,1 @@
+{"name":"sccuni-past-papers","private":true,"version":"2.0.0","engines":{"node":">=20"},"scripts":{"build":"node build.cjs","dev":"node local.cjs","test":"node --test test.cjs"}}
